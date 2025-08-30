@@ -1,0 +1,79 @@
+#Page {
+    display: flex;
+}
+
+.timeShower {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0 3% 0 3%;
+    width: 35%;
+}
+
+#date {
+    align-self: flex-start;
+    margin-left: 5vw;
+    font-size: 3vw;
+    font-weight: lighter;
+}
+
+#time {
+    font-size: 7vw;
+    font-weight: normal ;
+}
+
+#table {
+    display: inline-block;
+}
+
+.lessonBlock {
+    border: 2px solid #000;
+    border-radius: 16px;
+    text-align: center;
+}
+.timetbBlock {
+    text-align: center;
+    padding-right: 10px;
+}
+#weekShow {
+    font-weight: bold;
+}
+.lesline {
+    line-clamp: 2;
+    width: 19ch;
+    overflow: auto;
+}
+
+.emptyLines {
+    line-clamp: 4;
+    width: 19ch;
+}
+
+#selectBar {
+    display: flex;
+    gap: 10px;
+    justify-content:center;
+}
+
+.emptyBut {
+    border-radius: 4px;
+    text-align: center;
+    width: 30px;
+    height: 30px;
+}
+
+.selBut {
+    border: 2px solid #000;
+    border-radius: 4px;
+    text-align: center;
+    width: 30px;
+    height: 30px;
+
+    cursor: pointer;
+}
+
+.selectedBut {
+    background-color: skyblue;
+}
